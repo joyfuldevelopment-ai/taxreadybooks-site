@@ -6,7 +6,7 @@
 // Example: const FORM_ENDPOINT = "https://formspree.io/f/abcdwxyz";
 // Until an endpoint is pasted, the form shows a fallback message
 // directing people to hello@gettaxreadybooks.com.
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://formspree.io/f/xjyrlgvj";
 
 const form = document.getElementById("apply-form");
 const status = document.getElementById("form-status");

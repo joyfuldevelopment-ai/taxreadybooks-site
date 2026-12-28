@@ -6,12 +6,16 @@ person can edit these files, and Cloudflare Pages deploys the folder as-is.
 
 Files:
 
-- `index.html` - all the page copy, structure and SEO metadata
+- `index.html` - homepage copy, structure and SEO metadata
+- `behind-on-quickbooks.html` - article: 7 signs books are not tax-ready
+- `quickbooks-cleanup-cost.html` - article: cleanup costs in 2027
+- `stripe-paypal-quickbooks-mismatch.html` - article: processor payout matching
+- `1099-vendor-cleanup-checklist.html` - article: vendor cleanup checklist
 - `styles.css` - all the styling
 - `script.js` - the application form logic, including the form endpoint
 - `favicon.svg` - the site icon
 - `robots.txt` - tells search engines the site can be indexed
-- `sitemap.xml` - lists the homepage for search engines
+- `sitemap.xml` - lists the homepage and articles for search engines
 - `README.md` - this guide
 
 ## Step 1: Put the site on GitHub
@@ -24,8 +28,11 @@ GitHub is where the master copy of the website lives. You own it.
    works for hosting. Do not tick any of the "initialize" options.
 4. Click **Create repository**.
 5. On the next page, click **uploading an existing file**.
-6. Drag in the files from this folder: `index.html`, `styles.css`,
-   `script.js`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `README.md`.
+6. Drag in the files from this folder: `index.html`,
+   `behind-on-quickbooks.html`, `quickbooks-cleanup-cost.html`,
+   `stripe-paypal-quickbooks-mismatch.html`,
+   `1099-vendor-cleanup-checklist.html`, `styles.css`, `script.js`,
+   `favicon.svg`, `robots.txt`, `sitemap.xml`, `README.md`.
 7. Click **Commit changes**.
 
 Your website code is now in your GitHub account.
@@ -102,7 +109,8 @@ From then on, gettaxreadybooks.com shows the site directly.
   `styles.css`, describe the change, and paste the result back into
   GitHub. The site has no build step, so what you see in the files is
   exactly what gets published.
-- Copy changes live in `index.html`. Colors and layout live in
+- Homepage copy changes live in `index.html`. Article copy lives in
+  the four article HTML files. Colors and layout live in
   `styles.css`. The form endpoint lives at the top of `script.js`.
 
 ## Notes

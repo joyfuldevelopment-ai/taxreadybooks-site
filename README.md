@@ -6,9 +6,12 @@ person can edit these files, and Cloudflare Pages deploys the folder as-is.
 
 Files:
 
-- `index.html` - all the page copy and structure
+- `index.html` - all the page copy, structure and SEO metadata
 - `styles.css` - all the styling
 - `script.js` - the application form logic, including the form endpoint
+- `favicon.svg` - the site icon
+- `robots.txt` - tells search engines the site can be indexed
+- `sitemap.xml` - lists the homepage for search engines
 - `README.md` - this guide
 
 ## Step 1: Put the site on GitHub
@@ -21,8 +24,8 @@ GitHub is where the master copy of the website lives. You own it.
    works for hosting. Do not tick any of the "initialize" options.
 4. Click **Create repository**.
 5. On the next page, click **uploading an existing file**.
-6. Drag in the four files from this folder: `index.html`, `styles.css`,
-   `script.js`, `README.md`.
+6. Drag in the files from this folder: `index.html`, `styles.css`,
+   `script.js`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `README.md`.
 7. Click **Commit changes**.
 
 Your website code is now in your GitHub account.
